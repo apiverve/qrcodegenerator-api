@@ -226,7 +226,6 @@ A real response from the QR Code Generator API:
     "id": "b07577c8-e17f-4af3-aeff-94c74d9ea04a",
     "format": "png",
     "type": "url",
-    "correction": "M",
     "size": 5,
     "margin": 0,
     "expires": 1766096864874,
