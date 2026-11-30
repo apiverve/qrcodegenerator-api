@@ -11,7 +11,7 @@ namespace APIVerve.API.QRCodeGenerator
     public class QRCodeGeneratorQueryOptions
     {
         /// <summary>
-        /// The text or data to encode in the QR code
+        /// The text or data to encode in the QR code. For type=wifi, the network name (SSID) with password and encryption, or a full payload like T:WPA;S:MyNetwork;P:secret;;. For type=vcard, a contact name, vCard property lines (FN:, TEL:, EMAIL:) or a full BEGIN:VCARD card
         /// </summary>
         [JsonProperty("value")]
         public string Value { get; set; }
@@ -21,6 +21,24 @@ namespace APIVerve.API.QRCodeGenerator
         /// </summary>
         [JsonProperty("type")]
         public string Type { get; set; }
+
+        /// <summary>
+        /// Wi-Fi password when type=wifi and value is the network name
+        /// </summary>
+        [JsonProperty("password")]
+        public string Password { get; set; }
+
+        /// <summary>
+        /// Wi-Fi security when type=wifi: WPA (default when a password is given, covers WPA2), WEP, or nopass for an open network
+        /// </summary>
+        [JsonProperty("encryption")]
+        public string Encryption { get; set; }
+
+        /// <summary>
+        /// Set true when the Wi-Fi network does not broadcast its name (type=wifi)
+        /// </summary>
+        [JsonProperty("hidden")]
+        public bool? Hidden { get; set; }
 
         /// <summary>
         /// Output format. Vector formats (svg, webp) are premium.

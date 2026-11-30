@@ -41,9 +41,6 @@ namespace APIVerve.API.QRCodeGenerator
         [JsonProperty("type")]
         public string Type { get; set; }
 
-        [JsonProperty("correction")]
-        public string Correction { get; set; }
-
         [JsonProperty("size")]
         public long? Size { get; set; }
 

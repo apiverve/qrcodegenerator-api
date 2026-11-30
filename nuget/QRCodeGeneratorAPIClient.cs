@@ -69,6 +69,9 @@ namespace APIVerve.API.QRCodeGenerator
         {
             { "value", new ValidationRule { Type = "string", Required = true } },
             { "type", new ValidationRule { Type = "string", Required = false } },
+            { "password", new ValidationRule { Type = "string", Required = false } },
+            { "encryption", new ValidationRule { Type = "string", Required = false } },
+            { "hidden", new ValidationRule { Type = "boolean", Required = false } },
             { "format", new ValidationRule { Type = "string", Required = false } },
             { "size", new ValidationRule { Type = "number", Required = false } },
             { "margin", new ValidationRule { Type = "number", Required = false } },
