@@ -1,6 +1,6 @@
 name: apiverve_qrcodegenerator
 description: "QR Code Generator creates customizable QR codes with support for colors, gradients, logos, and various styling options. Generate professional QR codes for marketing, packaging, and digital experiences."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/qrcodegenerator?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/qrcodegenerator-api/tree/main/dart
 

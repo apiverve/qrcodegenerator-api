@@ -59,7 +59,6 @@ class QrcodegeneratorData {
   String? id;
   String? format;
   String? type;
-  String? correction;
   num? size;
   num? margin;
   num? expires;
@@ -69,7 +68,6 @@ class QrcodegeneratorData {
     this.id,
     this.format,
     this.type,
-    this.correction,
     this.size,
     this.margin,
     this.expires,
@@ -80,7 +78,6 @@ class QrcodegeneratorData {
       id: json['id'],
       format: json['format'],
       type: json['type'],
-      correction: json['correction'],
       size: json['size'],
       margin: json['margin'],
       expires: json['expires'],

@@ -49,8 +49,11 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/qrcodegenerator?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [value] (required) - The text or data to encode in the QR code
+/// * [value] (required) - The text or data to encode in the QR code. For type=wifi, the network name (SSID) with password and encryption, or a full payload like T:WPA;S:MyNetwork;P:secret;;. For type=vcard, a contact name, vCard property lines (FN:, TEL:, EMAIL:) or a full BEGIN:VCARD card
 /// * [type] - The type of data being encoded. Advanced types (wifi, vcard) are premium.
+/// * [password] - Wi-Fi password when type=wifi and value is the network name
+/// * [encryption] - Wi-Fi security when type=wifi: WPA (default when a password is given, covers WPA2), WEP, or nopass for an open network
+/// * [hidden] - Set true when the Wi-Fi network does not broadcast its name (type=wifi)
 /// * [format] - Output format. Vector formats (svg, webp) are premium.
 /// * [size] - Size of the QR code in pixels (50-2048)
 /// * [margin] - Margin around the QR code in pixels (0-100)
@@ -72,6 +75,9 @@ class QrcodegeneratorClient {
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
     'value': ValidationRule(type: 'string', required: true),
     'type': ValidationRule(type: 'string', required: false),
+    'password': ValidationRule(type: 'string', required: false),
+    'encryption': ValidationRule(type: 'string', required: false),
+    'hidden': ValidationRule(type: 'boolean', required: false),
     'format': ValidationRule(type: 'string', required: false),
     'size': ValidationRule(type: 'number', required: false),
     'margin': ValidationRule(type: 'number', required: false),
