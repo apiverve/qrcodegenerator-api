@@ -28,7 +28,6 @@ declare module '@apiverve/qrcodegenerator' {
       id:          null | string;
       format:      null | string;
       type:        null | string;
-      correction:  null | string;
       size:        number | null;
       margin:      number | null;
       expires:     number | null;
