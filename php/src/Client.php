@@ -36,6 +36,9 @@ class Client
     private const VALIDATION_RULES = [
         'value' => ['type' => 'string', 'required' => true],
         'type' => ['type' => 'string', 'required' => false],
+        'password' => ['type' => 'string', 'required' => false],
+        'encryption' => ['type' => 'string', 'required' => false],
+        'hidden' => ['type' => 'boolean', 'required' => false],
         'format' => ['type' => 'string', 'required' => false],
         'size' => ['type' => 'number', 'required' => false],
         'margin' => ['type' => 'number', 'required' => false],
