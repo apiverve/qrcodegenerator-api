@@ -26,6 +26,9 @@ class QrcodegeneratorAPIClient:
     VALIDATION_RULES = {
         "value": {"type": "string", "required": True},
         "type": {"type": "string", "required": False, "default": "text"},
+        "password": {"type": "string", "required": False},
+        "encryption": {"type": "string", "required": False},
+        "hidden": {"type": "boolean", "required": False, "default": False},
         "format": {"type": "string", "required": False, "default": "png"},
         "size": {"type": "number", "required": False, "default": "300"},
         "margin": {"type": "number", "required": False, "default": "10"},
