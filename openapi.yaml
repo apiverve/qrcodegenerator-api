@@ -92,7 +92,9 @@ paths:
                     (type=wifi)
                 format:
                   type: string
-                  description: Output format. Vector formats (svg, webp) are premium.
+                  description: >-
+                    Output format. Vector formats (svg, webp) are premium. jpg
+                    is accepted as jpeg.
                 size:
                   type: number
                   description: Size of the QR code in pixels (50-2048)
@@ -101,10 +103,14 @@ paths:
                   description: Margin around the QR code in pixels (0-100)
                 color:
                   type: string
-                  description: 'Foreground color as hex code (e.g., #000000)'
+                  description: >-
+                    Foreground color as a hex code (e.g., #000000, # optional)
+                    or a CSS color name such as black
                 backgroundColor:
                   type: string
-                  description: 'Background color as hex code (e.g., #ffffff)'
+                  description: >-
+                    Background color as a hex code (e.g., #ffffff, # optional),
+                    a CSS color name, or transparent
                 dotStyle:
                   type: string
                   description: Style of QR code dots
