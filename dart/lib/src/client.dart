@@ -54,11 +54,11 @@ final _formatPatterns = {
 /// * [password] - Wi-Fi password when type=wifi and value is the network name
 /// * [encryption] - Wi-Fi security when type=wifi: WPA (default when a password is given, covers WPA2), WEP, or nopass for an open network
 /// * [hidden] - Set true when the Wi-Fi network does not broadcast its name (type=wifi)
-/// * [format] - Output format. Vector formats (svg, webp) are premium.
+/// * [format] - Output format. Vector formats (svg, webp) are premium. jpg is accepted as jpeg.
 /// * [size] - Size of the QR code in pixels (50-2048)
 /// * [margin] - Margin around the QR code in pixels (0-100)
-/// * [color] - Foreground color as hex code (e.g., #000000)
-/// * [backgroundColor] - Background color as hex code (e.g., #ffffff)
+/// * [color] - Foreground color as a hex code (e.g., #000000, # optional) or a CSS color name such as black
+/// * [backgroundColor] - Background color as a hex code (e.g., #ffffff, # optional), a CSS color name, or transparent
 /// * [dotStyle] - Style of QR code dots
 /// * [cornerSquareStyle] - Style of corner squares
 /// * [cornerDotStyle] - Style of corner dots
