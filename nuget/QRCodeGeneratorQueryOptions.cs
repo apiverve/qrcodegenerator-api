@@ -41,7 +41,7 @@ namespace APIVerve.API.QRCodeGenerator
         public bool? Hidden { get; set; }
 
         /// <summary>
-        /// Output format. Vector formats (svg, webp) are premium.
+        /// Output format. Vector formats (svg, webp) are premium. jpg is accepted as jpeg.
         /// </summary>
         [JsonProperty("format")]
         public string Format { get; set; }
@@ -59,13 +59,13 @@ namespace APIVerve.API.QRCodeGenerator
         public double? Margin { get; set; }
 
         /// <summary>
-        /// Foreground color as hex code (e.g., #000000)
+        /// Foreground color as a hex code (e.g., #000000, # optional) or a CSS color name such as black
         /// </summary>
         [JsonProperty("color")]
         public string Color { get; set; }
 
         /// <summary>
-        /// Background color as hex code (e.g., #ffffff)
+        /// Background color as a hex code (e.g., #ffffff, # optional), a CSS color name, or transparent
         /// </summary>
         [JsonProperty("backgroundColor")]
         public string BackgroundColor { get; set; }
